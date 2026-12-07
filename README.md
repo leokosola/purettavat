@@ -1,0 +1,1 @@
+Kurssityö Haaga-Helia ammattikorkeakoulun datajournalismikurssille.

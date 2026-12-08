@@ -6,6 +6,7 @@ body {
     color: #363636;
     background-color: #f6f8f9;
     padding: 1em;
+    overflow-x: hidden;
 }
 
 h2 {

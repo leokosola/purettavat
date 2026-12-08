@@ -31,3 +31,7 @@ figcaption {
   padding-top: .5em;
   font-size: smaller;
 }
+
+.gsv {
+  min-width: 100%;
+}
